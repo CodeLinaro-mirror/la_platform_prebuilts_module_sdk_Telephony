@@ -135,6 +135,9 @@ java_sdk_library_import {
         "com.android.server.telecom",
         "com.android.internal.telecom",
     ],
+    dex_preopt: {
+        profile_guided: true,
+    },
     public: {
         jars: ["sdk_library/public/service-telecom-stubs.jar"],
         stub_srcs: ["sdk_library/public/service-telecom.srcjar"],

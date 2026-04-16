@@ -25,6 +25,7 @@ prebuilt_bootclasspath_fragment {
         "framework-telephony",
         "framework-telecom",
     ],
+    min_sdk_version: "36",
     fragments: [
         {
             apex: "com.android.art",
@@ -175,4 +176,5 @@ prebuilt_systemserverclasspath_fragment {
     apex_available: ["com.android.telephonycore"],
     licenses: ["telephony-module-sdk_Android-Apache-2.0"],
     contents: ["service-telecom"],
+    min_sdk_version: "37",
 }

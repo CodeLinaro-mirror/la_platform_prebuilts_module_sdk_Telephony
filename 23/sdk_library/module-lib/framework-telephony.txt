@@ -1,0 +1,12 @@
+// Signature format: 6.0
+// - style=java
+package android.telephony {
+
+  public final class TelephonyServicesInitializer {
+    method public static void initialize();
+    method public static void initialize(@NonNull android.content.Context);
+    method public static void registerServiceWrappers();
+  }
+
+}
+

@@ -1,0 +1,180 @@
+// This is auto-generated. DO NOT EDIT.
+
+package {
+    // A default list here prevents the license LSC from adding its own list which would
+    // be unnecessary as every module in the sdk already has its own licenses property.
+    default_applicable_licenses: ["Android-Apache-2.0"],
+}
+
+apex_contributions_defaults {
+    name: "telephony-module-sdk.contributions",
+    contents: [
+        "prebuilt_framework-telecom-compat-config",
+        "prebuilt_framework-telephony",
+        "prebuilt_framework-telecom",
+        "prebuilt_service-telecom",
+    ],
+}
+
+prebuilt_bootclasspath_fragment {
+    name: "com.android.telephony-bootclasspath-fragment",
+    visibility: ["//visibility:public"],
+    apex_available: ["com.android.telephonycore"],
+    licenses: ["telephony-module-sdk_Android-Apache-2.0"],
+    contents: [
+        "framework-telephony",
+        "framework-telecom",
+    ],
+    min_sdk_version: "36",
+    fragments: [
+        {
+            apex: "com.android.art",
+            module: "art-bootclasspath-fragment",
+        },
+    ],
+    hidden_api: {
+        annotation_flags: "hiddenapi/annotation-flags.csv",
+        metadata: "hiddenapi/metadata.csv",
+        index: "hiddenapi/index.csv",
+        signature_patterns: "hiddenapi/signature-patterns.csv",
+        filtered_stub_flags: "hiddenapi/filtered-stub-flags.csv",
+        filtered_flags: "hiddenapi/filtered-flags.csv",
+    },
+}
+
+prebuilt_platform_compat_config {
+    name: "framework-telecom-compat-config",
+    visibility: ["//visibility:public"],
+    licenses: ["telephony-module-sdk_Android-Apache-2.0"],
+    metadata: "compat_configs/framework-telecom-compat-config/framework-telecom-compat-config_meta.xml",
+}
+
+java_sdk_library_import {
+    name: "framework-telephony",
+    visibility: ["//visibility:public"],
+    apex_available: ["com.android.telephonycore"],
+    licenses: ["telephony-module-sdk_Android-Apache-2.0"],
+    shared_library: false,
+    permitted_packages: [
+        "android.telephony",
+        "com.android.telephony",
+        "com.android.internal.telephony",
+    ],
+    public: {
+        jars: ["sdk_library/public/framework-telephony-stubs.jar"],
+        stub_srcs: ["sdk_library/public/framework-telephony.srcjar"],
+        current_api: "sdk_library/public/framework-telephony.txt",
+        removed_api: "sdk_library/public/framework-telephony-removed.txt",
+        annotations: "sdk_library/public/framework-telephony_annotations.zip",
+        sdk_version: "module_current",
+    },
+    system: {
+        jars: ["sdk_library/system/framework-telephony-stubs.jar"],
+        stub_srcs: ["sdk_library/system/framework-telephony.srcjar"],
+        current_api: "sdk_library/system/framework-telephony.txt",
+        removed_api: "sdk_library/system/framework-telephony-removed.txt",
+        annotations: "sdk_library/system/framework-telephony_annotations.zip",
+        sdk_version: "module_current",
+    },
+    module_lib: {
+        jars: ["sdk_library/module-lib/framework-telephony-stubs.jar"],
+        stub_srcs: ["sdk_library/module-lib/framework-telephony.srcjar"],
+        current_api: "sdk_library/module-lib/framework-telephony.txt",
+        removed_api: "sdk_library/module-lib/framework-telephony-removed.txt",
+        annotations: "sdk_library/module-lib/framework-telephony_annotations.zip",
+        sdk_version: "module_current",
+    },
+}
+
+java_sdk_library_import {
+    name: "framework-telecom",
+    visibility: ["//visibility:public"],
+    apex_available: ["com.android.telephonycore"],
+    licenses: ["telephony-module-sdk_Android-Apache-2.0"],
+    shared_library: false,
+    permitted_packages: [
+        "android.telecom",
+        "com.android.internal",
+        "com.android.server.telecom",
+    ],
+    public: {
+        jars: ["sdk_library/public/framework-telecom-stubs.jar"],
+        stub_srcs: ["sdk_library/public/framework-telecom.srcjar"],
+        current_api: "sdk_library/public/framework-telecom.txt",
+        removed_api: "sdk_library/public/framework-telecom-removed.txt",
+        annotations: "sdk_library/public/framework-telecom_annotations.zip",
+        sdk_version: "module_current",
+    },
+    system: {
+        jars: ["sdk_library/system/framework-telecom-stubs.jar"],
+        stub_srcs: ["sdk_library/system/framework-telecom.srcjar"],
+        current_api: "sdk_library/system/framework-telecom.txt",
+        removed_api: "sdk_library/system/framework-telecom-removed.txt",
+        annotations: "sdk_library/system/framework-telecom_annotations.zip",
+        sdk_version: "module_current",
+    },
+    module_lib: {
+        jars: ["sdk_library/module-lib/framework-telecom-stubs.jar"],
+        stub_srcs: ["sdk_library/module-lib/framework-telecom.srcjar"],
+        current_api: "sdk_library/module-lib/framework-telecom.txt",
+        removed_api: "sdk_library/module-lib/framework-telecom-removed.txt",
+        annotations: "sdk_library/module-lib/framework-telecom_annotations.zip",
+        sdk_version: "module_current",
+    },
+}
+
+java_sdk_library_import {
+    name: "service-telecom",
+    visibility: ["//visibility:public"],
+    apex_available: [
+        "//apex_available:platform",
+        "com.android.telephonycore",
+    ],
+    shared_library: false,
+    permitted_packages: [
+        "android.telecom",
+        "com.android.server.telecom",
+        "com.android.internal.telecom",
+    ],
+    dex_preopt: {
+        profile_guided: true,
+    },
+    public: {
+        jars: ["sdk_library/public/service-telecom-stubs.jar"],
+        stub_srcs: ["sdk_library/public/service-telecom.srcjar"],
+        current_api: "sdk_library/public/service-telecom.txt",
+        removed_api: "sdk_library/public/service-telecom-removed.txt",
+        annotations: "sdk_library/public/service-telecom_annotations.zip",
+        sdk_version: "module_current",
+    },
+    system_server: {
+        jars: ["sdk_library/system-server/service-telecom-stubs.jar"],
+        stub_srcs: ["sdk_library/system-server/service-telecom.srcjar"],
+        current_api: "sdk_library/system-server/service-telecom.txt",
+        removed_api: "sdk_library/system-server/service-telecom-removed.txt",
+        annotations: "sdk_library/system-server/service-telecom_annotations.zip",
+        sdk_version: "system_server_current",
+    },
+}
+
+license {
+    name: "telephony-module-sdk_Android-Apache-2.0",
+    visibility: ["//visibility:private"],
+    license_kinds: ["SPDX-license-identifier-Apache-2.0"],
+    license_text: ["licenses/build/soong/licenses/LICENSE"],
+}
+
+license {
+    name: "telephony-module-sdk_opensourcerequest",
+    visibility: ["//visibility:private"],
+    license_text: ["licenses/build/soong/licenses/opensourcerequest"],
+}
+
+prebuilt_systemserverclasspath_fragment {
+    name: "com.android.telephony-systemserverclasspath-fragment",
+    visibility: ["//visibility:public"],
+    apex_available: ["com.android.telephonycore"],
+    licenses: ["telephony-module-sdk_Android-Apache-2.0"],
+    contents: ["service-telecom"],
+    min_sdk_version: "37",
+}

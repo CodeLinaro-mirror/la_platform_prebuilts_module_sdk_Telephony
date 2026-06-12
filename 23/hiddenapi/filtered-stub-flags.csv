@@ -101,6 +101,8 @@ Landroid/telecom/Call$Details;->CAPABILITY_SUPPORTS_VT_REMOTE_TX:I,public-api,sy
 Landroid/telecom/Call$Details;->CAPABILITY_SUPPORT_DEFLECT:I,public-api,system-api,test-api
 Landroid/telecom/Call$Details;->CAPABILITY_SUPPORT_HOLD:I,public-api,system-api,test-api
 Landroid/telecom/Call$Details;->CAPABILITY_SWAP_CONFERENCE:I,public-api,system-api,test-api
+Landroid/telecom/Call$Details;->CAPABILITY_TRANSFER:I,public-api,system-api,test-api
+Landroid/telecom/Call$Details;->CAPABILITY_TRANSFER_CONSULTATIVE:I,public-api,system-api,test-api
 Landroid/telecom/Call$Details;->DIRECTION_INCOMING:I,public-api,system-api,test-api
 Landroid/telecom/Call$Details;->DIRECTION_OUTGOING:I,public-api,system-api,test-api
 Landroid/telecom/Call$Details;->DIRECTION_UNKNOWN:I,public-api,system-api,test-api
@@ -1174,6 +1176,7 @@ Landroid/telecom/PhoneAccount;->CAPABILITY_EMERGENCY_CALLS_ONLY:I,system-api,tes
 Landroid/telecom/PhoneAccount;->CAPABILITY_EMERGENCY_PREFERRED:I,system-api,test-api
 Landroid/telecom/PhoneAccount;->CAPABILITY_EMERGENCY_VIDEO_CALLING:I,system-api,test-api
 Landroid/telecom/PhoneAccount;->CAPABILITY_MULTI_USER:I,system-api,test-api
+Landroid/telecom/PhoneAccount;->CAPABILITY_OPT_OUT_OF_PREMIUM_NETWORK:I,public-api,system-api,test-api
 Landroid/telecom/PhoneAccount;->CAPABILITY_PLACE_EMERGENCY_CALLS:I,public-api,system-api,test-api
 Landroid/telecom/PhoneAccount;->CAPABILITY_RTT:I,public-api,system-api,test-api
 Landroid/telecom/PhoneAccount;->CAPABILITY_SELF_MANAGED:I,public-api,system-api,test-api
@@ -1717,7 +1720,6 @@ Landroid/telecom/flags/CustomFeatureFlags$$ExternalSyntheticLambda21;->test(Ljav
 Landroid/telecom/flags/CustomFeatureFlags$$ExternalSyntheticLambda22;->test(Ljava/lang/Object;)Z,core-platform-api,public-api,system-api,test-api
 Landroid/telecom/flags/CustomFeatureFlags$$ExternalSyntheticLambda23;->test(Ljava/lang/Object;)Z,core-platform-api,public-api,system-api,test-api
 Landroid/telecom/flags/CustomFeatureFlags$$ExternalSyntheticLambda24;->test(Ljava/lang/Object;)Z,core-platform-api,public-api,system-api,test-api
-Landroid/telecom/flags/CustomFeatureFlags$$ExternalSyntheticLambda25;->test(Ljava/lang/Object;)Z,core-platform-api,public-api,system-api,test-api
 Landroid/telecom/flags/CustomFeatureFlags$$ExternalSyntheticLambda2;->test(Ljava/lang/Object;)Z,core-platform-api,public-api,system-api,test-api
 Landroid/telecom/flags/CustomFeatureFlags$$ExternalSyntheticLambda3;->test(Ljava/lang/Object;)Z,core-platform-api,public-api,system-api,test-api
 Landroid/telecom/flags/CustomFeatureFlags$$ExternalSyntheticLambda4;->test(Ljava/lang/Object;)Z,core-platform-api,public-api,system-api,test-api
@@ -1935,7 +1937,15 @@ Lcom/android/internal/telecom/jarjar/com/android/internal/telephony/flags/Custom
 Lcom/android/internal/telecom/jarjar/com/android/internal/telephony/flags/CustomFeatureFlags$$ExternalSyntheticLambda151;->test(Ljava/lang/Object;)Z,core-platform-api,public-api,system-api,test-api
 Lcom/android/internal/telecom/jarjar/com/android/internal/telephony/flags/CustomFeatureFlags$$ExternalSyntheticLambda152;->test(Ljava/lang/Object;)Z,core-platform-api,public-api,system-api,test-api
 Lcom/android/internal/telecom/jarjar/com/android/internal/telephony/flags/CustomFeatureFlags$$ExternalSyntheticLambda153;->test(Ljava/lang/Object;)Z,core-platform-api,public-api,system-api,test-api
+Lcom/android/internal/telecom/jarjar/com/android/internal/telephony/flags/CustomFeatureFlags$$ExternalSyntheticLambda154;->test(Ljava/lang/Object;)Z,core-platform-api,public-api,system-api,test-api
+Lcom/android/internal/telecom/jarjar/com/android/internal/telephony/flags/CustomFeatureFlags$$ExternalSyntheticLambda155;->test(Ljava/lang/Object;)Z,core-platform-api,public-api,system-api,test-api
+Lcom/android/internal/telecom/jarjar/com/android/internal/telephony/flags/CustomFeatureFlags$$ExternalSyntheticLambda156;->test(Ljava/lang/Object;)Z,core-platform-api,public-api,system-api,test-api
+Lcom/android/internal/telecom/jarjar/com/android/internal/telephony/flags/CustomFeatureFlags$$ExternalSyntheticLambda157;->test(Ljava/lang/Object;)Z,core-platform-api,public-api,system-api,test-api
+Lcom/android/internal/telecom/jarjar/com/android/internal/telephony/flags/CustomFeatureFlags$$ExternalSyntheticLambda158;->test(Ljava/lang/Object;)Z,core-platform-api,public-api,system-api,test-api
+Lcom/android/internal/telecom/jarjar/com/android/internal/telephony/flags/CustomFeatureFlags$$ExternalSyntheticLambda159;->test(Ljava/lang/Object;)Z,core-platform-api,public-api,system-api,test-api
 Lcom/android/internal/telecom/jarjar/com/android/internal/telephony/flags/CustomFeatureFlags$$ExternalSyntheticLambda15;->test(Ljava/lang/Object;)Z,core-platform-api,public-api,system-api,test-api
+Lcom/android/internal/telecom/jarjar/com/android/internal/telephony/flags/CustomFeatureFlags$$ExternalSyntheticLambda160;->test(Ljava/lang/Object;)Z,core-platform-api,public-api,system-api,test-api
+Lcom/android/internal/telecom/jarjar/com/android/internal/telephony/flags/CustomFeatureFlags$$ExternalSyntheticLambda161;->test(Ljava/lang/Object;)Z,core-platform-api,public-api,system-api,test-api
 Lcom/android/internal/telecom/jarjar/com/android/internal/telephony/flags/CustomFeatureFlags$$ExternalSyntheticLambda16;->test(Ljava/lang/Object;)Z,core-platform-api,public-api,system-api,test-api
 Lcom/android/internal/telecom/jarjar/com/android/internal/telephony/flags/CustomFeatureFlags$$ExternalSyntheticLambda17;->test(Ljava/lang/Object;)Z,core-platform-api,public-api,system-api,test-api
 Lcom/android/internal/telecom/jarjar/com/android/internal/telephony/flags/CustomFeatureFlags$$ExternalSyntheticLambda18;->test(Ljava/lang/Object;)Z,core-platform-api,public-api,system-api,test-api
@@ -2102,9 +2112,7 @@ Lcom/android/server/telecom/flags/CustomFeatureFlags$$ExternalSyntheticLambda25;
 Lcom/android/server/telecom/flags/CustomFeatureFlags$$ExternalSyntheticLambda26;->test(Ljava/lang/Object;)Z,core-platform-api,public-api,system-api,test-api
 Lcom/android/server/telecom/flags/CustomFeatureFlags$$ExternalSyntheticLambda27;->test(Ljava/lang/Object;)Z,core-platform-api,public-api,system-api,test-api
 Lcom/android/server/telecom/flags/CustomFeatureFlags$$ExternalSyntheticLambda28;->test(Ljava/lang/Object;)Z,core-platform-api,public-api,system-api,test-api
-Lcom/android/server/telecom/flags/CustomFeatureFlags$$ExternalSyntheticLambda29;->test(Ljava/lang/Object;)Z,core-platform-api,public-api,system-api,test-api
 Lcom/android/server/telecom/flags/CustomFeatureFlags$$ExternalSyntheticLambda2;->test(Ljava/lang/Object;)Z,core-platform-api,public-api,system-api,test-api
-Lcom/android/server/telecom/flags/CustomFeatureFlags$$ExternalSyntheticLambda30;->test(Ljava/lang/Object;)Z,core-platform-api,public-api,system-api,test-api
 Lcom/android/server/telecom/flags/CustomFeatureFlags$$ExternalSyntheticLambda3;->test(Ljava/lang/Object;)Z,core-platform-api,public-api,system-api,test-api
 Lcom/android/server/telecom/flags/CustomFeatureFlags$$ExternalSyntheticLambda4;->test(Ljava/lang/Object;)Z,core-platform-api,public-api,system-api,test-api
 Lcom/android/server/telecom/flags/CustomFeatureFlags$$ExternalSyntheticLambda5;->test(Ljava/lang/Object;)Z,core-platform-api,public-api,system-api,test-api
